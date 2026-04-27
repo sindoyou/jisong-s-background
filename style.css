@@ -1,0 +1,322 @@
+article {
+	display:  flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.A {
+	background: rgba(255, 255, 255, 0.25); 
+    backdrop-filter: blur(10px);          
+    
+
+	width:100vw;
+	height: 7vh;
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: -1;
+
+}
+.finder {
+	width: 10%;
+	height: 50%;
+	position: absolute;
+	left: 5%;
+	top: 30%;
+}
+
+.file {
+	width: 10%;
+	height: 50%;
+	position: absolute;
+	left: 9.8%;
+	top: 30%;
+}
+.edit {
+	
+	width: 10%;
+	height: 50%;
+	position: absolute;
+	left: 14%;
+	top: 30%;
+}
+.see {
+	
+	width: 10%;
+	height: 50%;
+	position: absolute;
+	left: 18.1%;
+	top: 30%;
+}
+.move {
+	width: 10%;
+	height: 50%;
+	position: absolute;
+	left: 22.1%;
+	top: 30%;
+
+
+}
+
+.날짜 {
+	
+	width: 10%;
+	height: 50%;
+	position: absolute;
+	right:10%;
+	top: 30%
+
+
+}
+
+.B {
+	/*background: red;*/
+	width: 40vw;
+	height: 35vh;
+	position: absolute;
+	left: 0;
+	top: 7vh;
+}
+.calender {
+	width: 34%;
+	background: darkslategray;
+	color: white;
+	height: 70%;
+	position: absolute;
+	left: 10%;
+	top:15%;
+	border-radius: 20px;
+}
+.weather {
+	width: 34%;
+	background: darkslategray;
+	color: white;
+	height: 70%;
+	position: absolute;
+	right: 10%;
+	top:15%;
+	border-radius: 20px;
+}
+
+.C {
+	/*background: purple;*/
+	height: 45vh;
+	width: 40vw;
+	position: absolute;
+	left: 0;
+	top:42vh;
+
+}
+.picture {
+	background:darkslategray;
+	color: white;
+	width: 80%;
+	height: 55%;
+	position: absolute;
+	left: 10%;
+	top: 5%;
+	border-radius: 20px;
+}
+
+
+.D {
+	
+	/*background: yellow;*/
+	height: 80vh;
+	width: 60vw;
+	top: 7vh;
+	position: absolute;
+	left: 40vw;
+}
+.task1 {
+	background: skyblue;
+	height: 15%;
+	width: 15%;
+	position: absolute;
+	left: 5%;
+	top:5%;
+
+}
+.task2 {
+	background: skyblue;
+	height: 15%;
+	width: 15%;
+	position: absolute;
+	top: 5%;
+	left: 25%;
+
+}
+.task3 {
+	background: skyblue;
+	height: 15%;
+	width: 15%;
+	position: absolute;
+	top: 5%;
+	left: 45%;
+}
+.task4 {
+	background: skyblue;
+	height: 15%;
+	width: 15%;
+	position: absolute;
+	top: 5%;
+	left: 65%;
+}
+.task5 {
+	background: skyblue;
+	height: 15%;
+	width: 15%;
+	position: absolute;
+	top: 25%;
+	left: 5%;
+
+}
+
+
+
+.E {
+	background: rgba(255, 255, 255, 0.5);
+	height: 13vh;
+	width: 100vw;
+	top: 87vh;
+	position: absolute;
+	left: 0;
+
+}
+.safari {
+	background:#48a6fe;
+	height: 70%;
+	width: 5%;
+	position: absolute;
+	top: 14%;
+	left: 2%;
+	border-radius: 10px;
+}
+.email {
+	background: #48a6fe;
+	height: 70%;
+	width: 5%;
+	position: absolute;
+	top: 14%;
+	left: 9%;
+	border-radius: 10px;
+}
+.map {
+	background: #1ce901;
+	height: 70%;
+	width: 5%;
+	position: absolute;
+	top: 14%;
+	left: 16%;c
+	border-radius: 10px;
+}
+.call {
+	background: #1ce901;
+	height: 70%;
+	width: 5%;
+	position: absolute;
+	top: 14%;
+	left: 23%;
+	border-radius: 10px;
+}
+.caly {
+	background: #1ce901;
+	height: 70%;
+	width: 5%;
+	position: absolute;
+	top: 14%;
+	left: 30%;
+	border-radius: 10px;
+}
+.note {
+	background: white;
+	height: 70%;
+	width: 5%;
+	position: absolute;
+	top: 14%;
+	left: 37%;
+	border-radius: 10px;
+}
+.music {
+	background: #fe5c87 ;
+	height: 70%;
+	width: 5%;
+	position: absolute;
+	top: 14%;
+	left: 44%;
+	border-radius: 10px;
+}
+.설정 {
+	background: gray;
+	height: 70%;
+	width: 5%;
+	position: absolute;
+	top: 14%;
+	left: 51%;
+	border-radius: 10px;
+}
+.연락처 {
+	background: lightseagreen;
+	height: 70%;
+	width: 5%;
+	position: absolute;
+	top: 14%;
+	left: 58%;
+	border-radius: 10px;
+}
+.메신저 {
+	background: blue;
+	height: 70%;
+	width: 5%;
+	position: absolute;
+	top: 14%;
+	left: 65%;
+	border-radius: 10px;
+}
+.illustrate {
+	background: greenyellow;
+	height: 70%;
+	width: 5%;
+	position: absolute;
+	top: 14%;
+	left: 72%;
+	border-radius: 10px;
+}
+.appstore {
+	background: #48a6fe;
+	height: 70%;
+	width: 5%;
+	position: absolute;
+	top: 14%;
+	left: 79%;
+	border-radius: 10px;
+}
+.체스 {
+	background: white;
+	height: 70%;
+	width: 5%;
+	position: absolute;
+	top: 14%;
+	left: 86%;
+	border-radius: 10px;
+}
+.indsign {
+	background: deeppink;
+	height: 70%;
+	width: 5%;
+	position: absolute;
+	top: 14%;
+	left: 93%;
+	border-radius: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
